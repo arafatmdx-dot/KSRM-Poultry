@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <public type="mipmap" name="fg" id="0x7f020000" />
+    <public type="mipmap" name="ic" id="0x7f020001" />
+    <public type="color" name="deep" id="0x7f030000" />
+    <public type="color" name="bar" id="0x7f030001" />
+    <public type="color" name="bg" id="0x7f030002" />
+    <public type="style" name="App" id="0x7f040000" />
+</resources>
